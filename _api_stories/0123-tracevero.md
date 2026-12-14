@@ -1,7 +1,7 @@
 ---
-title: 'Sentry MCP setup: find errors in the right project'
-link: https://tracevero.com/blog/sentry-mcp-setup
-published: '2026-10-02'
+title: 'PostHog MCP setup: check projects and analytics queries'
+link: https://tracevero.com/blog/posthog-mcp-setup
+published: '2026-10-03'
 provider: tracevero
 repo: https://github.com/api-evangelist/tracevero
 domain: tracevero.com
